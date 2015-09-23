@@ -5,5 +5,5 @@
 | Rails Girls Taiwan  | [Rails Girls Taiwan](http://railsgirls.tw/) | [railsgirlstw](https://www.facebook.com/railsgirlstw?fref=ts) | 不定期週二晚上，五倍紅寶石出礦坑          | 
 | RailsFun.tw         | [Ruby&Rails Fun!!](http://railsfun.tw/)  | [railsfun.tw](https://www.facebook.com/groups/railsfun.tw/) | 每周三晚上                     | 
 | 高雄 Rails Meetup |  | [Kaohsiung Rails Meetup x 讀書會](https://www.facebook.com/groups/569223303140308)| 每週三晚上 | 
-| Ruby Taiwan | <ruby.tw> | [RubyTaiwan](https://www.facebook.com/groups/142197385837507/) | N/A |
+| Ruby Taiwan | [Ruby Taiwan](https://ruby.tw) | [RubyTaiwan](https://www.facebook.com/groups/142197385837507/) | N/A |
 | Taipei.rb | N/A | N/A | N/A |
