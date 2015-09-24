@@ -1,4 +1,4 @@
-| Title               | Website                                  | FB                                       | Time & Location               | 
+| Title               | Website                                  | Facebook                                       | Time & Location               | 
 | ------------------- | ---------------------------------------- | ---------------------------------------- | ------------------------- | 
 | Rails Taiwan Meetup | [Rails Taiwan Meetup](http://www.meetup.com/rails-taiwan) | [railstaiwan](https://www.facebook.com/railstaiwan?fref=ts) | 每周二 19：30pm , Deroot 休閒空間 | 
 | Ruby on Rails 新手村 |    N/A                                      | [RailsRookie](https://www.facebook.com/groups/RailsRookie/) | 每周四 19：30pm , Deroot 休閒空間 | 
