@@ -8,4 +8,5 @@
 | 桃園 Ruby on Rails 讀書會 | N/A | [桃園 Ruby on Rails 讀書會](https://www.facebook.com/groups/tyror/) | 每月第 1、3 週六上午 10-1 2點 桃園市中壢區環北路 398 號 5F-7（中壢區公所旁，慈惠三街口） |
 | Ruby Taiwan | [Ruby Taiwan](https://ruby.tw) | [RubyTaiwan](https://www.facebook.com/groups/142197385837507/) | N/A |
 | Taipei.rb | N/A | N/A | N/A |
-| RORTaichung | N/A | [Ruby on Rails 臺中練功房](https://www.facebook.com/groups/RORTaichung/) | 曉明摩斯 |
+| RORTaichung | N/A | [Ruby on Rails 臺中練功房](https://www.facebook.com/groups/RORTaichung/) | 每周四 18：30
+，曉明摩斯 |
